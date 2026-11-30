@@ -10,11 +10,14 @@ const toPascalCase = (name: string) =>
     character.toUpperCase()
   );
 
-const list = lucide.map(({ name, tags }) => ({
-  name,
-  Icon: icons[toPascalCase(name) as keyof typeof icons],
-  keywords: [name, ...tags].join("\n").toLowerCase(),
-}));
+// Names the installed lucide-react no longer exports are left out
+const list = lucide
+  .filter(({ name }) => toPascalCase(name) in icons)
+  .map(({ name, tags }) => ({
+    name,
+    Icon: icons[toPascalCase(name) as keyof typeof icons],
+    keywords: [name, ...tags].join("\n").toLowerCase(),
+  }));
 
 // Memoized, so a search re-renders only the icons that appear or disappear
 const IconItem = memo(function IconItem({
