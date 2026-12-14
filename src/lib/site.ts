@@ -3,8 +3,8 @@ import pages from "@/data/pages.json";
 import stats from "@/data/stats.json";
 
 export const site = {
-  title: "AdminKit Demo",
-  slogan: "React Admin Template",
+  title: "AdminKit React Demo",
+  slogan: "Free Bootstrap 5 Admin Dashboard",
   description:
     "Responsive Admin & Dashboard Template based on React and Bootstrap 5",
   year: new Date().getFullYear(),

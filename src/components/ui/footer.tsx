@@ -10,7 +10,7 @@ export function Footer() {
             <p className="mb-0">
               <a
                 className="text-body-secondary"
-                href="https://adminkit.io/"
+                href="https://adminkit.io/react/"
                 target="_blank"
               >
                 <strong>AdminKit</strong>

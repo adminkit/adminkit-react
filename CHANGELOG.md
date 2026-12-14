@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Demo title: "AdminKit React Demo - Free Bootstrap 5 Admin Dashboard" on the homepage and "<page> | AdminKit React Demo" on the other pages, so search results name the React edition. The description and `og:title`/`og:description` in `index.html` match the homepage, for crawlers that do not run JavaScript. The footer's AdminKit link goes to https://adminkit.io/react/.
 - Upgrade to Bootstrap v5.3.9
 - Upgrade dependencies
 
